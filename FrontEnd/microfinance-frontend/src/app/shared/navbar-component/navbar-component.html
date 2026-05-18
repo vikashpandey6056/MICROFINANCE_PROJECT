@@ -1,0 +1,16 @@
+<header class="header">
+  <div class="logo">
+    Unnati MicroFinance
+  </div>
+
+  <nav class="nav-links">
+    <a href="#" (click)="openLogin($event)">Login</a>
+    <a routerLink="/company-dashboard">Home</a>
+    <a routerLink="/branches">Branches</a>
+  </nav>
+</header>
+
+<app-login
+  [showLogin]="isLoginOpen"
+  (close)="closeLogin()">
+</app-login>

@@ -1,0 +1,258 @@
+/* company-dashboard.component.css */
+
+.company-dashboard {
+  font-family: var(--font-body);
+  color: var(--primary-color);
+  background-color: #f9fafb;
+}
+
+/* HERO SECTION */
+
+.hero-section {
+  min-height: 90vh;
+  background:
+    linear-gradient(rgba(17, 24, 39, 0.72), rgba(17, 24, 39, 0.72)),
+    url('https://images.unsplash.com/photo-1520607162513-77705c0f0d4a')
+    center/cover no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero-overlay {
+  color: var(--text-light);
+  max-width: 900px;
+}
+
+.hero-overlay h1 {
+  font-family: var(--font-heading);
+  font-size: 56px;
+  margin-bottom: 18px;
+  color: var(--text-light);
+}
+
+.hero-overlay p {
+  font-size: 22px;
+  margin-bottom: 32px;
+  color: #e5e7eb;
+}
+
+.hero-btn {
+  padding: 14px 30px;
+  border: none;
+  background-color: var(--secondary-color);
+  color: var(--primary-dark);
+  font-weight: 700;
+  font-size: 16px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.hero-btn:hover {
+  background-color: #f59e0b;
+  transform: translateY(-2px);
+}
+
+/* COMMON SECTION */
+
+.section {
+  padding: 75px 20px;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.section h2 {
+  font-family: var(--font-heading);
+  font-size: 38px;
+  margin-bottom: 25px;
+  color: var(--primary-dark);
+  text-align: center;
+}
+
+.section p {
+  line-height: 1.8;
+  margin-bottom: 18px;
+  font-size: 17px;
+  color: var(--primary-soft);
+}
+
+/* ABOUT */
+
+.about-section {
+  background-color: #ffffff;
+}
+
+/* MISSION */
+
+.mission-section {
+  background-color: #f3f4f6;
+}
+
+.cards-container {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.info-card {
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 16px;
+  border-top: 5px solid var(--secondary-color);
+  box-shadow: 0 8px 22px rgba(31, 41, 55, 0.08);
+  width: 450px;
+  transition: 0.3s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-6px);
+}
+
+.info-card h3 {
+  font-family: var(--font-heading);
+  margin-bottom: 15px;
+  color: var(--primary-dark);
+}
+
+/* SERVICES */
+
+.services-section {
+  background-color: #ffffff;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 26px;
+  margin-top: 40px;
+}
+
+.service-card {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 16px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 8px 20px rgba(31, 41, 55, 0.07);
+  transition: 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--secondary-color);
+}
+
+.service-card h3 {
+  font-family: var(--font-heading);
+  margin-bottom: 15px;
+  color: var(--primary-dark);
+}
+
+/* PRESENCE */
+
+.presence-section {
+  background-color: #f3f4f6;
+}
+
+.presence-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.stat-card {
+  background: var(--primary-color);
+  color: var(--text-light);
+  padding: 32px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 8px 22px rgba(31, 41, 55, 0.12);
+}
+
+.stat-card h3 {
+  font-family: var(--font-heading);
+  font-size: 42px;
+  margin-bottom: 10px;
+  color: var(--secondary-color);
+}
+
+.stat-card p {
+  color: #e5e7eb;
+  margin-bottom: 0;
+}
+
+/* WHY CHOOSE US */
+
+.choose-section {
+  background-color: #ffffff;
+}
+
+.choose-list {
+  margin-top: 32px;
+  list-style: none;
+  padding: 0;
+}
+
+.choose-list li {
+  background: #ffffff;
+  padding: 18px 20px;
+  margin-bottom: 15px;
+  border-left: 6px solid var(--secondary-color);
+  border-radius: 10px;
+  font-size: 17px;
+  color: var(--primary-soft);
+  box-shadow: 0 5px 14px rgba(31, 41, 55, 0.07);
+}
+
+/* FOOTER MESSAGE */
+
+.footer-message {
+  background: var(--primary-dark);
+  color: var(--text-light);
+  text-align: center;
+  padding: 75px 20px;
+}
+
+.footer-message h2 {
+  font-family: var(--font-heading);
+  font-size: 40px;
+  margin-bottom: 20px;
+  color: var(--secondary-color);
+}
+
+.footer-message p {
+  max-width: 850px;
+  margin: auto;
+  line-height: 1.8;
+  font-size: 18px;
+  color: #e5e7eb;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .hero-overlay h1 {
+    font-size: 38px;
+  }
+
+  .hero-overlay p {
+    font-size: 18px;
+  }
+
+  .section h2 {
+    font-size: 30px;
+  }
+
+  .info-card {
+    width: 100%;
+  }
+}

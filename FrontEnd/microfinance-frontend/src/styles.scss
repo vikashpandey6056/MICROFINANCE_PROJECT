@@ -1,0 +1,28 @@
+/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@300;400;500&display=swap');
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: #1f2937;
+  --secondary-color: #fbbf24;
+  --text-light: white;
+
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'DM Sans', sans-serif;
+
+  --primary-dark: #111827;
+  --primary-soft: #374151;
+  --text-muted: #9ca3af;
+  --text-dim: #6b7280;
+  --danger-color: #f87171;
+}
